@@ -1,0 +1,16 @@
+{
+  "name": "heifer",
+  "version": "1.0.0",
+  "description": "A starting point to nodeJS, npm, nvm and javascript runtime world through bootdotdev",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "hoang-nguyen",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/cli": "^7.29.17",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17"
+  }
+}
